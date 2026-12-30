@@ -25,7 +25,7 @@ export const contact = {
   whatsapp: 'https://api.whatsapp.com/send?phone=527717742823',
   phone: { label: '+52 771 774 2823', href: 'tel:+527717742823' },
   email: { label: 'a.jacobo@duck-hack.com', href: 'mailto:a.jacobo@duck-hack.com' },
-  address: 'Zempoala, CP 43845, Hidalgo, México',
+  address: 'Pachuca, CP 42083, Hidalgo, México',
 }
 
 export const sections = [
